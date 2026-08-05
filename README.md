@@ -62,7 +62,7 @@ API REST completa para gestão de clínica médica, desenvolvida em **Java + Spr
 
 🔗 [Ver deploy ao vivo](https://healthcare-api-iv3z.onrender.com)
 
-<img src="https://raw.githubusercontent.com/annakkarolyne/healthcare-api/main/docs/screenshots/dashboard.png" width="100%" />
+<img src="https://raw.githubusercontent.com/annakkarolyne/healthcare-api/main/docs/screenshots/tela-login.png" width="100%" />
 
 **Destaques técnicos:** arquitetura em camadas (controller/service/repository) · autenticação e autorização com Spring Security + JWT · modelagem relacional (médicos, pacientes, consultas, pagamentos) · containerização com Docker · documentação Swagger/OpenAPI
 
