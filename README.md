@@ -1,14 +1,25 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=140&section=header&text=Ana%20Caroline&fontSize=42&fontColor=f5f0ff&fontAlignY=52&desc=Dados%20e%20Back-end&descColor=c4b8e8&descSize=16&descAlignY=75" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=140&section=header&text=Ana%20Caroline&fontSize=42&fontColor=f5f0ff&fontAlignY=52&desc=Back-end%20Developer&descColor=c4b8e8&descSize=16&descAlignY=75" width="100%" />
 
 </div>
 
-Olá! Sou **Ana Caroline**, em transição para **Análise de Dados / Engenharia de Dados**, com base sólida em **Back-end (Java, Spring Boot)**. Estudante de Análise e Desenvolvimento de Sistemas na Fatec Americana.
+Olá! Sou **Ana Caroline**, desenvolvedora **Back-end** em busca de oportunidade na área, com foco em **Java e Spring Boot**. Estudante de Análise e Desenvolvimento de Sistemas na Fatec Americana.
 
-Apaixonada por modelagem de dados, código limpo e por transformar dados brutos em decisões — de pipelines ETL a dashboards com Power BI. Atualmente aprofundando **DAX**, **testes automatizados** e **Docker**. 🐳
+Gosto de construir APIs REST robustas, com autenticação segura (JWT), arquitetura em camadas e boas práticas de código limpo. Também tenho vivência com banco de dados e análise de dados (Python, SQL, Power BI), o que me ajuda a pensar em modelagem e performance de ponta a ponta. Atualmente aprofundando **testes automatizados** e **Docker**. 🐳
 
 ---
+
+**Back-end**
+
+![Java](https://img.shields.io/badge/Java-0f0f18?style=for-the-badge&logo=openjdk&logoColor=a78bfa&labelColor=1a1a2e)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0f0f18?style=for-the-badge&logo=springboot&logoColor=a78bfa&labelColor=1a1a2e)
+![Spring Security](https://img.shields.io/badge/Spring_Security-0f0f18?style=for-the-badge&logo=springsecurity&logoColor=a78bfa&labelColor=1a1a2e)
+![Hibernate](https://img.shields.io/badge/Hibernate_%2F_JPA-0f0f18?style=for-the-badge&logo=hibernate&logoColor=a78bfa&labelColor=1a1a2e)
+![Maven](https://img.shields.io/badge/Maven-0f0f18?style=for-the-badge&logo=apachemaven&logoColor=a78bfa&labelColor=1a1a2e)
+![JWT](https://img.shields.io/badge/JWT-0f0f18?style=for-the-badge&logo=jsonwebtokens&logoColor=a78bfa&labelColor=1a1a2e)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0f0f18?style=for-the-badge&labelColor=1a1a2e)
+![Python](https://img.shields.io/badge/Python-0f0f18?style=for-the-badge&logo=python&logoColor=a78bfa&labelColor=1a1a2e)
 
 **Dados e Banco de Dados**
 
@@ -20,13 +31,6 @@ Apaixonada por modelagem de dados, código limpo e por transformar dados brutos 
 ![DAX](https://img.shields.io/badge/DAX-0f0f18?style=for-the-badge&labelColor=1a1a2e)
 ![ETL](https://img.shields.io/badge/ETL-0f0f18?style=for-the-badge&labelColor=1a1a2e)
 ![Modelagem Dimensional](https://img.shields.io/badge/Modelagem_Dimensional-0f0f18?style=for-the-badge&labelColor=1a1a2e)
-
-**Back-end**
-
-![Java](https://img.shields.io/badge/Java-0f0f18?style=for-the-badge&logo=openjdk&logoColor=a78bfa&labelColor=1a1a2e)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-0f0f18?style=for-the-badge&logo=springboot&logoColor=a78bfa&labelColor=1a1a2e)
-![Spring Security](https://img.shields.io/badge/Spring_Security-0f0f18?style=for-the-badge&logo=springsecurity&logoColor=a78bfa&labelColor=1a1a2e)
-![Python](https://img.shields.io/badge/Python-0f0f18?style=for-the-badge&logo=python&logoColor=a78bfa&labelColor=1a1a2e)
 
 **Front-end**
 
@@ -49,6 +53,28 @@ Apaixonada por modelagem de dados, código limpo e por transformar dados brutos 
 ## 🚀 Projetos em Destaque
 
 <table>
+<tr>
+<td width="100%">
+
+### [healthcare-api](https://github.com/annakkarolyne/healthcare-api)
+
+API REST completa para gestão de clínica médica, desenvolvida em **Java + Spring Boot** — autenticação via **JWT**, controle de acesso por perfil (roles), agendamento de consultas, gestão financeira e documentação interativa com Swagger.
+
+🔗 [Ver deploy ao vivo](https://healthcare-api-iv3z.onrender.com)
+
+<img src="https://raw.githubusercontent.com/annakkarolyne/healthcare-api/main/docs/screenshots/dashboard.png" width="100%" />
+
+**Destaques técnicos:** arquitetura em camadas (controller/service/repository) · autenticação e autorização com Spring Security + JWT · modelagem relacional (médicos, pacientes, consultas, pagamentos) · containerização com Docker · documentação Swagger/OpenAPI
+
+![Java](https://img.shields.io/badge/Java-0f0f18?style=flat-square&logo=openjdk&logoColor=a78bfa&labelColor=1a1a2e)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0f0f18?style=flat-square&logo=springboot&logoColor=a78bfa&labelColor=1a1a2e)
+![Spring Security](https://img.shields.io/badge/Spring_Security-0f0f18?style=flat-square&logo=springsecurity&logoColor=a78bfa&labelColor=1a1a2e)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f0f18?style=flat-square&logo=postgresql&logoColor=a78bfa&labelColor=1a1a2e)
+![Docker](https://img.shields.io/badge/Docker-0f0f18?style=flat-square&logo=docker&logoColor=a78bfa&labelColor=1a1a2e)
+![JWT](https://img.shields.io/badge/JWT-0f0f18?style=flat-square&logo=jsonwebtokens&logoColor=a78bfa&labelColor=1a1a2e)
+
+</td>
+</tr>
 <tr>
 <td width="100%">
 
