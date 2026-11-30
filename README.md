@@ -99,7 +99,7 @@ public class AnaCaroline {
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/annakkarolyne/usermanagement"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1a2e,100:4c1d95&height=180&text=%F0%9F%94%90%20JWT%20Auth%20API&fontSize=30&fontColor=ede9fe&desc=register%20%C2%B7%20login%20%C2%B7%20roles&descSize=15&descColor=c4b5fd&descAlignY=72&fontAlignY=45" width="100%" /></a>
+<a href="https://github.com/annakkarolyne/usermanagement"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1a2e,100:4c1d95&height=460&text=%F0%9F%94%90%20JWT%20Auth%20API&fontSize=70&fontColor=ede9fe&desc=register%20%C2%B7%20login%20%C2%B7%20roles&descSize=34&descColor=c4b5fd&descAlignY=72&fontAlignY=45" width="100%" /></a>
 
 **🔐 [User Management API](https://github.com/annakkarolyne/usermanagement)**<br>
 <sub>Authentication API with registration, login, JWT and ADMIN / USER role-based authorization.</sub>
