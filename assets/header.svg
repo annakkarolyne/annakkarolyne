@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260">
+<defs>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#ddd6fe"/><stop offset="1" stop-color="#a78bfa"/>
+  </linearGradient>
+  <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#a78bfa" stop-opacity="0.55"/><stop offset="0.5" stop-color="#7c3aed" stop-opacity="0.15"/><stop offset="1" stop-color="#ec4899" stop-opacity="0.45"/>
+  </linearGradient>
+  <linearGradient id="glyph" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#e9d5ff"/><stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <radialGradient id="o1"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.75"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  <radialGradient id="o2"><stop offset="0" stop-color="#db2777" stop-opacity="0.45"/><stop offset="1" stop-color="#db2777" stop-opacity="0"/></radialGradient>
+  <radialGradient id="o3"><stop offset="0" stop-color="#2563eb" stop-opacity="0.35"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity="0.045"/></pattern>
+  <clipPath id="clip"><rect width="840" height="260" rx="22"/></clipPath>
+  <style>
+    .f1{animation:f1 9s ease-in-out infinite alternate}
+    .f2{animation:f2 11s ease-in-out infinite alternate}
+    .float{animation:fl 6s ease-in-out infinite alternate}
+    .float2{animation:fl 7.5s ease-in-out -2s infinite alternate}
+    .float3{animation:fl 6.8s ease-in-out -4s infinite alternate}
+    .pulse{animation:pu 2s ease-out infinite;transform-origin:68px 62px}
+    @keyframes f1{to{transform:translate(-40px,25px)}}
+    @keyframes f2{to{transform:translate(35px,-20px)}}
+    @keyframes fl{to{transform:translateY(-8px)}}
+    @keyframes pu{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}
+  </style>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="840" height="260" fill="#0d0b1a"/>
+  <rect width="840" height="260" fill="url(#grid)"/>
+  <circle class="f1" cx="700" cy="40" r="270" fill="url(#o1)"/>
+  <circle class="f2" cx="520" cy="300" r="220" fill="url(#o2)"/>
+  <circle class="f2" cx="80" cy="-30" r="230" fill="url(#o3)"/>
+</g>
+<rect x="0.5" y="0.5" width="839" height="259" rx="21.5" fill="none" stroke="url(#border)"/>
+
+<!-- status pill -->
+<rect x="48" y="48" width="196" height="28" rx="14" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.35"/>
+<circle class="pulse" cx="68" cy="62" r="4" fill="#22c55e"/>
+<circle cx="68" cy="62" r="4" fill="#4ade80"/>
+<text x="82" y="66.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#86efac" letter-spacing="0.3">Open to opportunities</text>
+
+<text x="46" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="800" fill="url(#name)" letter-spacing="-1.5">Ana Caroline</text>
+<text x="48" y="176" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#c4b5fd">Back-End Developer <tspan fill="#6b6690">·</tspan> Java &amp; Spring Boot</text>
+<text x="48" y="214" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9a93c4">Americana, SP · Brazil<tspan fill="#6b6690">   ·   </tspan>Portuguese (native)<tspan fill="#6b6690">   ·   </tspan>English (fluent)</text>
+
+<!-- right side emblem -->
+<g class="float">
+  <g transform="rotate(-8 700 128)">
+    <rect x="628" y="58" width="144" height="144" rx="32" fill="#1a1530" fill-opacity="0.85" stroke="url(#border)" stroke-width="1.5"/>
+    <text x="700" y="150" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="58" font-weight="700" fill="url(#glyph)">{ }</text>
+  </g>
+</g>
+<g class="float2">
+  <rect x="560" y="40" width="92" height="26" rx="13" fill="#1a1530" stroke="#6DB33F" stroke-opacity="0.6"/>
+  <circle cx="574" cy="53" r="3.5" fill="#6DB33F"/>
+  <text x="583" y="57.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#d9f99d">Spring Boot</text>
+</g>
+<g class="float3">
+  <rect x="740" y="190" width="64" height="26" rx="13" fill="#1a1530" stroke="#f472b6" stroke-opacity="0.6"/>
+  <circle cx="754" cy="203" r="3.5" fill="#f472b6"/>
+  <text x="763" y="207.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#fbcfe8">JWT</text>
+</g>
+<g class="float2">
+  <rect x="582" y="196" width="94" height="26" rx="13" fill="#1a1530" stroke="#60a5fa" stroke-opacity="0.6"/>
+  <circle cx="596" cy="209" r="3.5" fill="#60a5fa"/>
+  <text x="605" y="213.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#bfdbfe">PostgreSQL</text>
+</g>
+<g class="float3">
+  <rect x="768" y="70" width="52" height="26" rx="13" fill="#1a1530" stroke="#f59e0b" stroke-opacity="0.6"/>
+  <circle cx="782" cy="83" r="3.5" fill="#f59e0b"/>
+  <text x="790" y="87.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#fde68a">Java</text>
+</g>
+</svg>
