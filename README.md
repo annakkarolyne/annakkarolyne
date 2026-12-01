@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ana Caroline Bugatto: Back-End Developer, Java and Spring Boot. Americana, SP, Brazil. Portuguese (native), English (fluent). Open to opportunities." />
+  <img src="assets/header-v2.svg" width="100%" alt="Ana Caroline Bugatto: Back-End Developer, Java and Spring Boot. Americana, SP, Brazil. Portuguese (native), English (intermediate). Open to opportunities." />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 <img src="assets/title-about.svg" width="100%" alt="About me" />
 
-<img src="assets/about-card.svg" width="100%" alt="About me: Back-End Developer building secure, well-structured REST APIs with Java, Spring Boot, Spring Security, JWT, PostgreSQL and Docker. Systems Analysis and Development student at Fatec Americana. Based in Americana, SP, Brazil. Languages: Portuguese and English (fluent). 3+ years in sales and retail. Looking for a Junior Back-End Developer or Software Engineering Intern role." />
+<img src="assets/about-card-v2.svg" width="100%" alt="About me: Back-End Developer building secure, well-structured REST APIs with Java, Spring Boot, Spring Security, JWT, PostgreSQL and Docker. Systems Analysis and Development student at Fatec Americana. Based in Americana, SP, Brazil. Languages: Portuguese and English (intermediate). 3+ years in sales and retail. Looking for a Junior Back-End Developer or Software Engineering Intern role." />
 
 <br><br>
 

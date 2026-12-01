@@ -44,7 +44,7 @@
 
 <text x="46" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="800" fill="url(#name)" letter-spacing="-1.5">Ana Caroline</text>
 <text x="48" y="176" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#c4b5fd">Back-End Developer <tspan fill="#6b6690">·</tspan> Java &amp; Spring Boot</text>
-<text x="48" y="214" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9a93c4">Americana, SP · Brazil<tspan fill="#6b6690">   ·   </tspan>Portuguese (native)<tspan fill="#6b6690">   ·   </tspan>English (fluent)</text>
+<text x="48" y="214" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9a93c4">Americana, SP · Brazil<tspan fill="#6b6690">   ·   </tspan>Portuguese (native)<tspan fill="#6b6690">   ·   </tspan>English (intermediate)</text>
 
 <!-- right side emblem -->
 <g class="float">
